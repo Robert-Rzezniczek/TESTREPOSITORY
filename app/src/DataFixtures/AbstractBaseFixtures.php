@@ -46,16 +46,16 @@ abstract class AbstractBaseFixtures extends Fixture
     abstract protected function loadData(): void;
 
     /**
-     * Create many objects at once:.
+     * Create many objects at once:
      *
      *      $this->createMany(10, 'user', function(int $i) {
      *          $user = new User();
      *          $user->setFirstName('Ryan');
      *
-     *           return $user;
+     *           Return $user;
      *      });
      *
-     * @param int      $count              Number of object to create
+     * @param int      $count              Number of objects to create
      * @param string   $referenceGroupName Tag these created objects with this group name,
      *                                     and use this later with getRandomReference(s)
      *                                     to fetch only from this specific group
@@ -81,7 +81,7 @@ abstract class AbstractBaseFixtures extends Fixture
     }
 
     /**
-     * Set random reference to the object.
+     * Set a random reference to the object.
      *
      * @param string $referenceGroupName Objects reference group name
      * @param string $className          Class name
@@ -97,7 +97,7 @@ abstract class AbstractBaseFixtures extends Fixture
     }
 
     /**
-     * Get array of objects references based on count.
+     * Get an array of objects references based on count.
      *
      * @param string $referenceGroupName Objects reference group name
      * @param string $className          Objects class name
@@ -118,7 +118,7 @@ abstract class AbstractBaseFixtures extends Fixture
     }
 
     /**
-     * Get reference name list by class name.
+     * Get a reference name list by class name.
      *
      * @param string $referenceGroupName Objects reference group name
      * @param string $className          Objects class name

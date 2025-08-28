@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="messages">
+    <body>
+      <trans-unit id="message.title_not_blank">
+        <source>message.title_not_blank</source>
+        <target>Title cannot be blank.</target>
+      </trans-unit>
+      <trans-unit id="message.title_too_short">
+        <source>message.title_too_short</source>
+        <target>Title is too short.</target>
+      </trans-unit>
+      <trans-unit id="message.edited_successfully">
+        <source>message.edited_successfully</source>
+        <target>Edited successfully.</target>
+      </trans-unit>
+      <trans-unit id="title.book_edit">
+        <source>title.book_edit</source>
+        <target>Edit Book</target>
+      </trans-unit>
+      <trans-unit id="action.edit">
+        <source>action.edit</source>
+        <target>Edit</target>
+      </trans-unit>
+      <trans-unit id="title.book_list">
+        <source>title.book_list</source>
+        <target>Book List</target>
+      </trans-unit>
+      <trans-unit id="label.id">
+        <source>label.id</source>
+        <target>Id</target>
+      </trans-unit>
+      <trans-unit id="label.title">
+        <source>label.title</source>
+        <target>Title</target>
+      </trans-unit>
+      <trans-unit id="label.totalPages">
+        <source>label.totalPages</source>
+        <target>Total Pages</target>
+      </trans-unit>
+      <trans-unit id="label.publishedYear">
+        <source>label.publishedYear</source>
+        <target>Published Year</target>
+      </trans-unit>
+      <trans-unit id="label.genre">
+        <source>label.genre</source>
+        <target>Genre</target>
+      </trans-unit>
+      <trans-unit id="label.authors">
+        <source>label.authors</source>
+        <target>Authors</target>
+      </trans-unit>
+      <trans-unit id="label.publisher">
+        <source>label.publisher</source>
+        <target>Publisher</target>
+      </trans-unit>
+      <trans-unit id="label.actions">
+        <source>label.actions</source>
+        <target>Actions</target>
+      </trans-unit>
+      <trans-unit id="action.view">
+        <source>action.view</source>
+        <target>View</target>
+      </trans-unit>
+      <trans-unit id="message.empty_list">
+        <source>message.empty_list</source>
+        <target>List is empty.</target>
+      </trans-unit>
+      <trans-unit id="title.book_view">
+        <source>title.book_view</source>
+        <target>Book View #%id%</target>
+      </trans-unit>
+      <trans-unit id="action.back_to_list">
+        <source>action.back_to_list</source>
+        <target>Back to List</target>
+      </trans-unit>
+      <trans-unit id="message.record_not_found">
+        <source>message.record_not_found</source>
+        <target>Record not found.</target>
+      </trans-unit>
+      <trans-unit id="message.form_error">
+        <source>message.form_error</source>
+        <target>Form error.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

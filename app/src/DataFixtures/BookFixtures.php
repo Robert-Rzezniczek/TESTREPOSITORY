@@ -1,5 +1,9 @@
 <?php
 
+/**
+ * Book Fixtures.
+ */
+
 namespace App\DataFixtures;
 
 use App\Entity\Author;
@@ -8,8 +12,26 @@ use App\Entity\Genre;
 use App\Entity\Publisher;
 use Doctrine\Common\DataFixtures\DependentFixtureInterface;
 
+/**
+ * Class BookFixtures.
+ */
 class BookFixtures extends AbstractBaseFixtures implements DependentFixtureInterface
 {
+    /**
+     * Gets dependencies.
+     *
+     * @return string[] string[]
+     */
+    public function getDependencies(): array
+    {
+        return [AuthorFixtures::class, GenreFixtures::class, PublisherFixtures::class];
+    }
+
+    /**
+     * Loads the data.
+     *
+     * @return void void
+     */
     protected function loadData(): void
     {
         $this->createMany(100, 'books', function ($i) {
@@ -31,10 +53,5 @@ class BookFixtures extends AbstractBaseFixtures implements DependentFixtureInter
 
             return $book;
         });
-    }
-
-    public function getDependencies(): array
-    {
-        return [AuthorFixtures::class, GenreFixtures::class, PublisherFixtures::class];
     }
 }

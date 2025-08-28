@@ -1,5 +1,9 @@
 <?php
 
+/**
+ * Book Repository.
+ */
+
 namespace App\Repository;
 
 use App\Entity\Publisher;
@@ -7,10 +11,17 @@ use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
 use Doctrine\Persistence\ManagerRegistry;
 
 /**
- * @extends ServiceEntityRepository<Publisher>
+ * Class PublisherRepository.
+ *
+ * @extends ServiceEntityRepository<Publisher> ServiceEntityRepository<Publisher>
  */
 class PublisherRepository extends ServiceEntityRepository
 {
+    /**
+     * Construct.
+     *
+     * @param ManagerRegistry $registry ManagerRegistry
+     */
     public function __construct(ManagerRegistry $registry)
     {
         parent::__construct($registry, Publisher::class);

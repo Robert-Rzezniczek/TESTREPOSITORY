@@ -1,13 +1,28 @@
 <?php
 
+/**
+ * Genre Fixtures.
+ */
+
 namespace App\DataFixtures;
 
 use App\Entity\Genre;
 
+/**
+ * Class GenreFixtures.
+ */
 class GenreFixtures extends AbstractBaseFixtures
 {
+    /**
+     * Genre Name list.
+     *
+     * @var string[] string[]
+     */
     private readonly array $genreNameList;
 
+    /**
+     * Construct.
+     */
     public function __construct()
     {
         /*
@@ -38,6 +53,11 @@ class GenreFixtures extends AbstractBaseFixtures
         ];
     }
 
+    /**
+     * Loads the data.
+     *
+     * @return void void
+     */
     protected function loadData(): void
     {
         $this->createMany(count($this->genreNameList), 'genres', function (int $i) {

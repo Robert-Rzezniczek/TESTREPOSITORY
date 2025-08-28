@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pl" datatype="plaintext" original="messages">
+    <body>
+      <trans-unit id="message.title_not_blank">
+        <source>message.title_not_blank</source>
+        <target>Tytuł nie może być pusty.</target>
+      </trans-unit>
+      <trans-unit id="message.title_too_short">
+        <source>message.title_too_short</source>
+        <target>Tytuł jest za krótki.</target>
+      </trans-unit>
+      <trans-unit id="message.edited_successfully">
+        <source>message.edited_successfully</source>
+        <target>Pomyślnie edytowano.</target>
+      </trans-unit>
+      <trans-unit id="title.book_edit">
+        <source>title.book_edit</source>
+        <target>Edytuj książkę</target>
+      </trans-unit>
+      <trans-unit id="action.edit">
+        <source>action.edit</source>
+        <target>Edytuj</target>
+      </trans-unit>
+      <trans-unit id="title.book_list">
+        <source>title.book_list</source>
+        <target>Lista książek</target>
+      </trans-unit>
+      <trans-unit id="label.id">
+        <source>label.id</source>
+        <target>Id</target>
+      </trans-unit>
+      <trans-unit id="label.title">
+        <source>label.title</source>
+        <target>Tytuł</target>
+      </trans-unit>
+      <trans-unit id="label.totalPages">
+        <source>label.totalPages</source>
+        <target>Liczba stron</target>
+      </trans-unit>
+      <trans-unit id="label.publishedYear">
+        <source>label.publishedYear</source>
+        <target>Rok wydania</target>
+      </trans-unit>
+      <trans-unit id="label.genre">
+        <source>label.genre</source>
+        <target>Gatunek</target>
+      </trans-unit>
+      <trans-unit id="label.authors">
+        <source>label.authors</source>
+        <target>Autorzy</target>
+      </trans-unit>
+      <trans-unit id="label.publisher">
+        <source>label.publisher</source>
+        <target>Wydawca</target>
+      </trans-unit>
+      <trans-unit id="label.actions">
+        <source>label.actions</source>
+        <target>Akcje</target>
+      </trans-unit>
+      <trans-unit id="action.view">
+        <source>action.view</source>
+        <target>Wyświetl</target>
+      </trans-unit>
+      <trans-unit id="message.empty_list">
+        <source>message.empty_list</source>
+        <target>Lista jest pusta.</target>
+      </trans-unit>
+      <trans-unit id="title.book_view">
+        <source>title.book_view</source>
+        <target>Widok książki #%id%</target>
+      </trans-unit>
+      <trans-unit id="action.back_to_list">
+        <source>action.back_to_list</source>
+        <target>Powrót do listy</target>
+      </trans-unit>
+      <trans-unit id="message.record_not_found">
+        <source>message.record_not_found</source>
+        <target>Rekord nie znaleziony.</target>
+      </trans-unit>
+      <trans-unit id="message.form_error">
+        <source>message.form_error</source>
+        <target>Błąd formularza.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,5 +1,9 @@
 <?php
 
+/**
+ * Genre Repository.
+ */
+
 namespace App\Repository;
 
 use App\Entity\Genre;
@@ -7,10 +11,17 @@ use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
 use Doctrine\Persistence\ManagerRegistry;
 
 /**
+ * Class GenreRepository.
+ *
  * @extends ServiceEntityRepository<Genre>
  */
 class GenreRepository extends ServiceEntityRepository
 {
+    /**
+     * Construct.
+     *
+     * @param ManagerRegistry $registry ManagerRegistry
+     */
     public function __construct(ManagerRegistry $registry)
     {
         parent::__construct($registry, Genre::class);
